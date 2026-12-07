@@ -11,6 +11,7 @@ sending valid transactions.
 - **Watchdog:** kicked by every complete, error-free transaction; window 1.64 ms to 105 ms
 - **Clock:** 10 MHz, SCLK up to 2.5 MHz (1 MHz recommended)
 - **Size:** 1x1 tile
+- **Layout viewer:** https://ayushms.github.io/tapeout-spi-watchdog/
 - **Datasheet:** [docs/info.md](docs/info.md)
 
 ## How it works
