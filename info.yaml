@@ -1,7 +1,7 @@
 # Tiny Tapeout project information
 project:
   title:        "Hardware SPI Bus Anomaly & Watchdog Monitor"      # Project title
-  author:       ""      # Your name
+  author:       "Ayushms"      # Your name
   description:  "Passive SPI bus monitor that flags framing, timeout, spurious-clock and glitch anomalies, with a transaction-kicked watchdog"      # One line description of what your project does
   language:     "Verilog" # other examples include SystemVerilog, Amaranth, VHDL, etc
   clock_hz:     10000000      # Clock frequency in Hz (or 0 if not applicable)
